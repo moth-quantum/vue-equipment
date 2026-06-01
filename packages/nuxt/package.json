@@ -23,7 +23,7 @@
     "@nuxt/test-utils": "^3.18.0",
     "@nuxtjs/tailwindcss": "catalog:",
     "nuxt": "catalog:",
-    "vitest": "^3.1.2"
+    "vitest": "^4.1.0"
   },
   "scripts": {
     "build": "pnpm dlx nuxi prepare playground && nuxt-module-build build --outDir ../../dist/nuxt",
